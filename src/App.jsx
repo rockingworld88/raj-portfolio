@@ -33,6 +33,14 @@ export default function App() {
 
   return (
     <div className="relative min-h-screen animated-bg circuit-bg overflow-x-hidden">
+      {/* Startup screen */}
+      <div className="startup-overlay">
+        <div className="startup-name">RAJ SINGH</div>
+        <div className="startup-title">Electrical &amp; Automation Engineer</div>
+        <div className="startup-bar-wrap">
+          <div className="startup-bar" />
+        </div>
+      </div>
       {/* Mouse glow */}
       <div ref={glowRef} className="mouse-glow" />
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
