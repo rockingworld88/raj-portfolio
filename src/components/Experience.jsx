@@ -34,25 +34,25 @@ export default function Experience() {
                 className="md:pl-16 relative"
               >
                 {/* Timeline dot */}
-                <div className="hidden md:flex absolute left-0 top-6 items-center justify-center w-10 h-10 rounded-full bg-navy-900 border-2 border-blue-500/40 z-10">
-                  <Briefcase size={16} className="text-blue-400" />
+                <div className="hidden md:flex absolute left-0 top-6 items-center justify-center w-10 h-10 rounded-full bg-white/5 border border-white/10 z-10">
+                  <Briefcase size={16} className="text-cyan-300" />
                 </div>
 
-                <div className={`glass glass-hover card-shine rounded-2xl p-6 ${job.current ? 'border border-emerald-500/30' : 'border border-blue-500/15'}`}>
+                <div className="glass glass-hover card-shine rounded-2xl p-6 border border-white/10">
                   <div className="flex flex-wrap items-start justify-between gap-2 mb-4">
                     <div>
                       <div className="flex items-center gap-2 flex-wrap">
                         <h3 className="font-bold text-white">{job.role}</h3>
                         {job.current && (
-                          <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-950/60 border border-emerald-500/30 text-xs text-emerald-400">
+                          <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/5 border border-white/15 text-xs text-cyan-300">
                             <span className="status-dot w-1.5 h-1.5" style={{ width: 6, height: 6 }} />
                             Current
                           </span>
                         )}
                       </div>
-                      <p className="text-blue-400 text-sm font-medium mt-0.5">{job.company}</p>
+                      <p className="text-cyan-300/80 text-sm font-medium mt-0.5">{job.company}</p>
                     </div>
-                    <span className="text-xs font-mono text-slate-500 bg-slate-800/50 px-2 py-1 rounded-md whitespace-nowrap">
+                    <span className="text-xs font-mono text-slate-500 bg-white/5 border border-white/8 px-2 py-1 rounded-md whitespace-nowrap">
                       {job.period}
                     </span>
                   </div>
@@ -60,7 +60,7 @@ export default function Experience() {
                   <ul className="space-y-1.5">
                     {job.bullets.map((b) => (
                       <li key={b} className="flex items-start gap-2 text-sm text-slate-400">
-                        <ChevronRight size={14} className="text-blue-500 flex-shrink-0 mt-0.5" />
+                        <ChevronRight size={14} className="text-cyan-300/60 flex-shrink-0 mt-0.5" />
                         {b}
                       </li>
                     ))}
