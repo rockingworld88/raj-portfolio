@@ -5,7 +5,12 @@ import { skills } from '../data'
 
 const iconMap = { Zap, Settings, Radio, Users }
 
-const c = { border: 'border-white/10', icon: 'text-cyan-300', bg: 'bg-white/5', dot: 'bg-cyan-300' }
+const colorMap = {
+  blue: { border: 'border-blue-500/30', icon: 'text-blue-400', bg: 'bg-blue-500/10', dot: 'bg-blue-400' },
+  cyan: { border: 'border-cyan-500/30', icon: 'text-cyan-400', bg: 'bg-cyan-500/10', dot: 'bg-cyan-400' },
+  green: { border: 'border-emerald-500/30', icon: 'text-emerald-400', bg: 'bg-emerald-500/10', dot: 'bg-emerald-400' },
+  purple: { border: 'border-purple-500/30', icon: 'text-purple-400', bg: 'bg-purple-500/10', dot: 'bg-purple-400' },
+}
 
 export default function Skills() {
   const ref = useRef(null)
@@ -27,6 +32,7 @@ export default function Skills() {
         <div className="grid md:grid-cols-2 gap-6">
           {skills.map((cat, i) => {
             const Icon = iconMap[cat.icon] || Zap
+            const c = colorMap[cat.color] || colorMap.blue
 
             return (
               <motion.div
@@ -46,7 +52,7 @@ export default function Skills() {
                 <ul className="space-y-2">
                   {cat.items.map((item) => (
                     <li key={item} className="flex items-start gap-2.5 text-sm text-slate-300">
-                      <CheckCircle2 size={14} className="text-cyan-300 flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 size={14} className={`${c.icon} flex-shrink-0 mt-0.5`} />
                       {item}
                     </li>
                   ))}

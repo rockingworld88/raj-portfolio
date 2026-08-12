@@ -5,10 +5,16 @@ import { projects } from '../data'
 
 const iconMap = { Bot, Wrench, Radio, Cpu, Microscope }
 
-const unified = { tag: 'tech-tag-cyan', border: 'border-white/10', icon: 'text-cyan-300', bg: 'bg-white/5', badge: 'bg-white/5 text-slate-300 border-white/10' }
+const colorMap = {
+  blue: { tag: 'tech-tag', border: 'border-blue-400/30', icon: 'text-blue-300', bg: 'bg-blue-500/10', badge: 'bg-blue-400/10 text-blue-200 border-blue-300/20' },
+  cyan: { tag: 'tech-tag-cyan', border: 'border-cyan-400/30', icon: 'text-cyan-300', bg: 'bg-cyan-500/10', badge: 'bg-cyan-400/10 text-cyan-200 border-cyan-300/20' },
+  green: { tag: 'tech-tag-green', border: 'border-emerald-400/30', icon: 'text-emerald-300', bg: 'bg-emerald-500/10', badge: 'bg-emerald-400/10 text-emerald-200 border-emerald-300/20' },
+  amber: { tag: 'tech-tag', border: 'border-amber-400/30', icon: 'text-amber-300', bg: 'bg-amber-500/10', badge: 'bg-amber-400/10 text-amber-200 border-amber-300/20' },
+  purple: { tag: 'tech-tag', border: 'border-purple-400/30', icon: 'text-purple-300', bg: 'bg-purple-500/10', badge: 'bg-purple-400/10 text-purple-200 border-purple-300/20' },
+}
 
 function Modal({ project, onClose }) {
-  const c = unified
+  const c = colorMap[project.color] || colorMap.blue
   const Icon = iconMap[project.icon] || Cpu
 
   return (
@@ -79,7 +85,7 @@ function Modal({ project, onClose }) {
 function ProjectCard({ project, index, onOpen }) {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-60px' })
-  const c = unified
+  const c = colorMap[project.color] || colorMap.blue
   const Icon = iconMap[project.icon] || Cpu
 
   return (

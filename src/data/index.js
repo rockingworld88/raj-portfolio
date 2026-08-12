@@ -9,7 +9,7 @@ export const personal = {
   location: 'Haslet, TX',
   linkedin: 'https://www.linkedin.com/in/rajendra-singh-997a49275/',
   github: 'https://github.com/rockingworld88',
-  resume: '/Rajendra_Singh_Resume.pdf',
+  resume: '/Rajendra_Singh_Resume.docx',   // place resume in /public folder
 }
 
 export const summary =
