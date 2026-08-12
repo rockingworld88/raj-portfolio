@@ -13,7 +13,7 @@
 
   body {
     margin: 0;
-    background: #181c24;
+    background: #252a36;
     color: #e2e8f0;
     font-family: 'Inter', system-ui, sans-serif;
     overflow-x: hidden;
@@ -51,7 +51,7 @@
 
 @layer components {
   .glass {
-    background: rgba(12, 20, 32, 0.72);
+    background: rgba(255, 255, 255, 0.055);
     backdrop-filter: blur(14px) saturate(112%);
     -webkit-backdrop-filter: blur(14px) saturate(112%);
     border: 1px solid rgba(148, 196, 210, 0.11);
@@ -152,12 +152,12 @@
 }
 
 .site-shell {
-  background: #181c24;
+  background: #252a36;
 }
 
 /* Circuit board background pattern */
 .circuit-bg {
-  background-color: #181c24;
+  background-color: #252a36;
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 33v14M33 40h14' stroke='rgba(255,255,255,0.07)' stroke-width='1' stroke-linecap='square'/%3E%3C/svg%3E");
   background-size: 80px 80px;
@@ -165,7 +165,7 @@
 
 /* Animated gradient background */
 .animated-bg {
-  background-color: #181c24;
+  background-color: #252a36;
 }
 
 @keyframes gradient-x {
@@ -503,7 +503,7 @@ input:focus, textarea:focus {
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: #181c24;
+  background: #252a36;
   animation: startup-fade-out 0.38s cubic-bezier(.7, 0, .3, 1) 1.65s forwards;
 }
 
