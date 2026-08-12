@@ -7,7 +7,7 @@ export default function Hero() {
     <section
       id="hero"
       className="relative min-h-screen flex flex-col overflow-hidden"
-      style={{ background: 'linear-gradient(135deg, #0a0a0f 0%, #0d1117 50%, #060608 100%)' }}
+      style={{ background: '#111318' }}
     >
       {/* Grid overlay */}
       <div
