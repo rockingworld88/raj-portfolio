@@ -89,7 +89,7 @@ export default function About() {
             <div className="grid grid-cols-2 gap-4">
               {[
                 { icon: Radar, label: 'Domain Focus', value: 'Electrical & Automation' },
-                { icon: GraduationCap, label: 'Graduate Education', value: 'MS EE · Ohio University · Dec 2026 (pending confirmation)' },
+                { icon: GraduationCap, label: 'Graduate Education', value: 'MS EE · Ohio University · Completed Dec 2026' },
                 { icon: Cpu, label: 'Experience', value: '10+ Years Technical' },
                 { icon: Languages, label: 'Languages', value: 'English, Hindi, Nepali' },
               ].map(({ icon: Icon, label, value }) => (
