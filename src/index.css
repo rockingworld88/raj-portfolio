@@ -476,3 +476,20 @@ input:focus, textarea:focus {
     scroll-behavior: auto !important;
   }
 }
+
+/* Portfolio refresh: restrained engineering editorial style */
+.portfolio-refresh { background: #0b1422; color: #e2e8f0; }
+.portfolio-refresh main { position: relative; }
+.portfolio-refresh main > section { scroll-margin-top: 80px; }
+.portfolio-refresh main > section:not(#hero) { padding-top: 64px; padding-bottom: 64px; }
+.portfolio-refresh main > section:nth-child(even) { background: #101c2b; }
+.portfolio-refresh .hero-media { min-height: 82vh; animation: none; background-position: center; }
+.portfolio-refresh .glass { background: #142233; border: 1px solid #304256; box-shadow: none; backdrop-filter: none; }
+.portfolio-refresh .glass-hover:hover { border-color: #65b7c8; box-shadow: none; transform: translateY(-2px); }
+.portfolio-refresh .gradient-text { background: none; -webkit-text-fill-color: #f1f5f9; color: #f1f5f9; }
+.portfolio-refresh .section-label { color: #8ed7e2; letter-spacing: .15em; }
+.portfolio-refresh .btn-primary { background: #147b91; animation: none; box-shadow: none; }
+.portfolio-refresh .btn-primary::after, .portfolio-refresh .card-shine::after, .portfolio-refresh .hero-sweep { display: none; }
+.portfolio-refresh .float-icon, .portfolio-refresh .float-icon-2, .portfolio-refresh .float-icon-3, .portfolio-refresh .float-icon-4, .portfolio-refresh .float-icon-5, .portfolio-refresh .float-icon-6 { animation: none; }
+.portfolio-refresh a:focus-visible, .portfolio-refresh button:focus-visible { outline: 2px solid #a5f3fc; outline-offset: 4px; }
+@media(prefers-reduced-motion: reduce) { .portfolio-refresh *, .portfolio-refresh *::before, .portfolio-refresh *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } html { scroll-behavior: auto; } }
