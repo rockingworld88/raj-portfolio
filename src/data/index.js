@@ -13,7 +13,7 @@ export const personal = {
 }
 
 export const summary =
-  'Electrical and automation engineering professional with over 10 years of technical experience spanning industrial automation, RF and telecom systems, and production support. Lead technical support and automation project coordination for high-throughput mobile device processing, including 5G RF test system calibration, robotic integration, validation, troubleshooting, and operational handover. Combine engineering analysis with cross-functional coordination, technical documentation, and practical problem solving. Graduate studies in electrical engineering at Ohio University culminate in December 2026, pending formal degree confirmation.'
+  'Electrical and automation engineering professional with over 10 years of technical experience spanning industrial automation, RF and telecom systems, and production support. Lead technical support and automation project coordination for high-throughput mobile device processing, including 5G RF test system calibration, robotic integration, validation, troubleshooting, and operational handover. Combine engineering analysis with cross-functional coordination, technical documentation, and practical problem solving. Holds a Master of Science in Electrical Engineering from Ohio University (December 2026) and a Master of Science in Electronics & Communication Engineering from Sharda University. Published researcher in RF and antenna design.'
 
 export const typingTitles = [
   'Electrical Engineer',
@@ -64,6 +64,8 @@ export const skills = [
     items: [
       '5G NR RF testing, shield-box calibration & device validation',
       'RF diagnostics & performance analysis',
+      'CPW-fed, microstrip patch and UWB antenna design',
+      'S-parameter, impedance bandwidth and axial ratio analysis',
       'Telecom infrastructure support',
       'Site verification & acceptance testing',
       'Coverage & capacity troubleshooting',
@@ -243,7 +245,7 @@ export const education = [
   {
     degree: 'Master of Science — Electrical Engineering',
     school: 'Ohio University',
-    year: 'Dec 2026 · Degree confirmation pending',
+    year: 'Completed Dec 2026',
     icon: '🎓',
     tags: ['Microelectronics', 'Semiconductor Fabrication', 'Electronic Navigation', 'Engineering Management', 'Signal Processing'],
     color: 'blue',
