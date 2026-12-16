@@ -72,7 +72,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="text-base md:text-xl text-slate-300 max-w-2xl mb-5 leading-relaxed"
           >
-            Bridging industrial automation, RF systems, and production engineering to build reliable,
+            Leading technical support across industrial automation, 5G RF systems and production engineering to build reliable,
             high-performance technical systems.
           </motion.p>
 
@@ -84,7 +84,7 @@ export default function Hero() {
             className="flex flex-wrap items-center gap-2 text-sm text-slate-400 mb-9"
           >
             <span className="metric-pill"><MapPin size={14} className="text-cyan-300" />{personal.location}</span>
-            <span className="metric-pill"><Activity size={14} className="text-emerald-300" />Ohio University MS EE - Dec 2026</span>
+            <span className="metric-pill"><Activity size={14} className="text-emerald-300" />Ohio University MS EE · 2026</span>
           </motion.div>
 
           <motion.div

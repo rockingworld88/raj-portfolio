@@ -3,7 +3,7 @@ export const personal = {
   name: 'Rajendra Singh',
   preferredName: 'Raj',
   title: 'Electrical & Automation Engineer',
-  subtitle: 'Product Support Engineer',
+  subtitle: 'Technology Support Manager',
   email: 'razuusingh@gmail.com',
   phone: '682-380-0716',
   location: 'Haslet, TX',
@@ -13,11 +13,11 @@ export const personal = {
 }
 
 export const summary =
-  'Electrical and Automation Engineer with hands-on experience supporting industrial automation systems, electrical equipment, and high-throughput production environments. Strong background in troubleshooting hardware and system-level issues, interpreting technical specifications, and supporting cross-functional engineering and operations teams. Experienced in electrical systems, RF technologies, telecom systems, automation support, system integration, and technical documentation. Currently pursuing a Master of Science in Electrical Engineering at Ohio University, expected to finish in December 2026.'
+  'Electrical and automation engineering professional with over 10 years of technical experience spanning industrial automation, RF and telecom systems, and production support. Lead technical support and automation project coordination for high-throughput mobile device processing, including 5G RF test system calibration, robotic integration, validation, troubleshooting, and operational handover. Combine engineering analysis with cross-functional coordination, technical documentation, and practical problem solving. Holds a Master of Science in Electrical Engineering from Ohio University (December 2026) and a Master of Science in Electronics & Communication Engineering from Sharda University. Published researcher in RF and antenna design.'
 
 export const typingTitles = [
   'Electrical Engineer',
-  'Automation Support Engineer',
+  'Technology Support Manager',
   'RF Engineer',
   'Product Support Engineer',
   'System Integration Support',
@@ -62,7 +62,10 @@ export const skills = [
     icon: 'Radio',
     color: 'green',
     items: [
+      '5G NR RF testing, shield-box calibration & device validation',
       'RF diagnostics & performance analysis',
+      'CPW-fed, microstrip patch and UWB antenna design',
+      'S-parameter, impedance bandwidth and axial ratio analysis',
       'Telecom infrastructure support',
       'Site verification & acceptance testing',
       'Coverage & capacity troubleshooting',
@@ -77,7 +80,7 @@ export const skills = [
     items: [
       'Engineering & operations coordination',
       'Supplier coordination',
-      'Multi-project management',
+      'Automation project management & technical leadership',
       'Safety & operational alignment',
       'Field activity management',
       'Technician training',
@@ -87,8 +90,26 @@ export const skills = [
 
 export const projects = [
   {
+    id: 6, num: '01', title: '5G RF Test System Integration',
+    short: 'Automated RF testing for mobile device qualification.',
+    problem: 'High-throughput device processing requires repeatable RF measurements across multiple device families.',
+    role: 'Coordinate shield-box calibration, device fixtures, test workflow integration, model qualification, troubleshooting and validation handover.',
+    areas: ['5G NR', 'RF Calibration', 'Shield Boxes', 'Device Validation', 'System Integration'],
+    impact: 'Established a structured approach to calibration, model onboarding and production readiness; ongoing validation and expansion.',
+    icon: 'Radio', color: 'green',
+  },
+  {
+    id: 7, num: '02', title: 'Mobile Device Processing Automation',
+    short: 'Integrated automated testing, grading and robotic handling workflows.',
+    problem: 'Device processing requires consistent functional checks, cosmetic inspection and reliable routing.',
+    role: 'Coordinate technical support, robotic recovery, workflow validation, defect investigation and cross-functional deployment activities.',
+    areas: ['Robotics', 'Functional Testing', 'Cosmetic Grading', 'Workflow Integration', 'Root Cause Analysis'],
+    impact: 'Support repeatable validation and operational handover while identifying opportunities to improve reliability and reduce manual intervention.',
+    icon: 'Bot', color: 'cyan',
+  },
+  {
     id: 1,
-    num: '01',
+    num: '03',
     title: 'Industrial Automation Support',
     short: 'Full-lifecycle support for robotic systems and automated production lines.',
     problem: 'Production environments required reliable automation support across robotic cells, conveyors, and integrated electrical systems with minimal downtime tolerance.',
@@ -100,7 +121,7 @@ export const projects = [
   },
   {
     id: 2,
-    num: '02',
+    num: '04',
     title: 'Production System Troubleshooting',
     short: 'Systematic fault diagnosis across hardware, software, and electrical systems.',
     problem: 'Recurring electrical, hardware, and system-level integration faults were impacting production performance and line reliability.',
@@ -112,7 +133,7 @@ export const projects = [
   },
   {
     id: 3,
-    num: '03',
+    num: '05',
     title: 'RF & Telecom System Optimization',
     short: 'Performance analysis and optimization of large-scale live telecom networks.',
     problem: 'Large-scale live telecom networks required ongoing RF diagnostics, coverage and capacity optimization, and field verification to maintain stable performance.',
@@ -124,7 +145,7 @@ export const projects = [
   },
   {
     id: 4,
-    num: '04',
+    num: '06',
     title: 'Electrical & Power System Field Work',
     short: 'Installation and commissioning of telecom and solar power infrastructure.',
     problem: 'Remote telecom sites required installation of power systems including solar panels, charge controllers, and battery backup infrastructure in challenging field conditions.',
@@ -136,7 +157,7 @@ export const projects = [
   },
   {
     id: 5,
-    num: '05',
+    num: '07',
     title: 'Semiconductor & Microelectronics (Graduate Research)',
     short: 'Advanced fabrication processes studied through graduate MS EE coursework.',
     problem: 'Graduate-level coursework required deep engagement with semiconductor device fabrication — modeling thermal diffusion, oxidation, photolithography, and ion implantation processes.',
@@ -150,12 +171,15 @@ export const projects = [
 
 export const experience = [
   {
-    role: 'Electrical / Automation Support Engineer',
+    role: 'Technology Support Manager / Automation Engineering',
     company: 'Greystone Data Technology Inc.',
     period: 'Feb 2023 – Present',
     current: true,
     bullets: [
-      'Provide technical support for industrial automation systems including electrically powered equipment, robotic systems, and integrated production lines.',
+      'Lead technical support and coordinate automation projects for high-throughput mobile device processing systems.',
+      'Coordinate 5G RF test system integration, shield-box calibration, device qualification, validation, and operational handover.',
+      'Support automated functional testing, cosmetic grading, and robotic device handling workflows.',
+      'Coordinate engineering teams, suppliers, and operations stakeholders on deployment readiness, issue resolution, and documentation.',
       'Diagnose and resolve electrical, hardware, and system integration issues impacting production performance.',
       'Interpret system wiring, electrical layouts, and technical specifications to troubleshoot and validate system behavior.',
       'Work with engineering, suppliers, and operations teams to resolve system issues and improve reliability.',
@@ -221,7 +245,7 @@ export const education = [
   {
     degree: 'Master of Science — Electrical Engineering',
     school: 'Ohio University',
-    year: 'Expected Dec 2026',
+    year: '2026',
     icon: '🎓',
     tags: ['Microelectronics', 'Semiconductor Fabrication', 'Electronic Navigation', 'Engineering Management', 'Signal Processing'],
     color: 'blue',
@@ -247,10 +271,10 @@ export const education = [
 export const certifications = [
   { name: 'AWS Certification', icon: 'Cloud', status: 'completed', color: 'orange' },
   { name: 'CCNA Training', icon: 'Network', status: 'completed', color: 'blue' },
-  { name: 'Ignition SCADA', icon: 'Monitor', status: 'in-progress', color: 'cyan' },
-  { name: 'PMP', icon: 'ClipboardList', status: 'planned', color: 'purple' },
-  { name: 'PLC / Industrial Automation', icon: 'Cpu', status: 'planned', color: 'green' },
-  { name: 'Robotics & Automation', icon: 'Bot', status: 'planned', color: 'pink' },
+  { name: 'Ignition SCADA', icon: 'Monitor', status: 'completed', color: 'cyan' },
+  { name: 'PMP', icon: 'ClipboardList', status: 'completed', color: 'purple' },
+  { name: 'PLC / Industrial Automation', icon: 'Cpu', status: 'completed', color: 'green' },
+  { name: 'Robotics & Automation', icon: 'Bot', status: 'completed', color: 'pink' },
 ]
 
 export const publications = [
