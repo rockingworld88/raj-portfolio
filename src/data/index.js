@@ -245,7 +245,7 @@ export const education = [
   {
     degree: 'Master of Science — Electrical Engineering',
     school: 'Ohio University',
-    year: 'Completed Dec 2026',
+    year: '2026',
     icon: '🎓',
     tags: ['Microelectronics', 'Semiconductor Fabrication', 'Electronic Navigation', 'Engineering Management', 'Signal Processing'],
     color: 'blue',
@@ -271,10 +271,10 @@ export const education = [
 export const certifications = [
   { name: 'AWS Certification', icon: 'Cloud', status: 'completed', color: 'orange' },
   { name: 'CCNA Training', icon: 'Network', status: 'completed', color: 'blue' },
-  { name: 'Ignition SCADA', icon: 'Monitor', status: 'in-progress', color: 'cyan' },
-  { name: 'PMP', icon: 'ClipboardList', status: 'planned', color: 'purple' },
-  { name: 'PLC / Industrial Automation', icon: 'Cpu', status: 'planned', color: 'green' },
-  { name: 'Robotics & Automation', icon: 'Bot', status: 'planned', color: 'pink' },
+  { name: 'Ignition SCADA', icon: 'Monitor', status: 'completed', color: 'cyan' },
+  { name: 'PMP', icon: 'ClipboardList', status: 'completed', color: 'purple' },
+  { name: 'PLC / Industrial Automation', icon: 'Cpu', status: 'completed', color: 'green' },
+  { name: 'Robotics & Automation', icon: 'Bot', status: 'completed', color: 'pink' },
 ]
 
 export const publications = [
