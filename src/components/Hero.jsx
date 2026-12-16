@@ -84,7 +84,7 @@ export default function Hero() {
             className="flex flex-wrap items-center gap-2 text-sm text-slate-400 mb-9"
           >
             <span className="metric-pill"><MapPin size={14} className="text-cyan-300" />{personal.location}</span>
-            <span className="metric-pill"><Activity size={14} className="text-emerald-300" />Ohio University MS EE · Completed Dec 2026</span>
+            <span className="metric-pill"><Activity size={14} className="text-emerald-300" />Ohio University MS EE · 2026</span>
           </motion.div>
 
           <motion.div
